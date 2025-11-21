@@ -1,0 +1,312 @@
+<!Doctype html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Legon</title>
+	<style>
+		body{
+			font-family:"poppins", Arial, sans-serif;
+			margin:0;
+			padding:0;
+			background-color:#eef3f8;
+			color:#333;
+			line-height: 1.6;
+			}
+			header{
+				background:linear-gradient(135deg, #0078d4, #004d99);
+				color: white;
+				padding: 30px 20px;
+				text-align: center;
+				position: relative;
+			}
+			header h1{
+				margin: 0;
+				font-size: 2rem;
+				letter-spacing: 1px;
+			}
+			nav{
+				background-color: #0066cc;
+				padding: 12px 0;
+				text-align: center;
+			}
+			nav a{
+				color: white;
+				margin: 0 15px;
+				text-decoration: none;
+				font-weight: 600;
+			}
+			nav a:hover{
+				color: #ffd700;
+			}
+			main{
+				padding; 30px 20px;
+				max-width: 1000px;
+				margin:auto;
+			}
+			section{
+				background-color: white;
+				margin-bottom:25px;
+				padding: 25px;
+				border-radius: 30px;
+			}
+			section:hover {
+				transform: translateY(5px);
+			}
+			table{
+				width: 100%;
+				border-collapse: collapse;
+				margin-top: 15px;
+				border-radius: 8px;
+				overflow: hidden;
+			}
+			th, td{
+				text-align:left;
+				padding: 12px;
+				border-bottom: 1px solid #ddd;
+			}
+			th{
+				background-color:#0078d4;
+				color: white;
+			}
+			tr:nth-child(even){
+				background-color: #f8faff;
+			}
+			img, video{
+				border-radius: 10px;
+				margin-top: 12px;
+				width: 100%;
+				max-width: 350px;
+			}
+			form {
+				background-color:#fefefe;
+				padding: 20px;
+				border-radius: 10px;
+				max-width: 400px;
+			margin: auto;
+			}
+			label{
+				font-weight: 600;
+				display: block;
+				margin-top: 12px;
+			}
+			input, textarea{
+				width: 95%;
+				padding: 10px;
+				margin-top: 6px;
+				border: 1px solid #ccc;
+				border-radius: 6px;
+			}
+			button{
+				background-color: #0078d4;
+				color: white;
+				border: none;
+				padding: 12px;
+				
+				border-radius: 6px;
+				fornt-size: 16px;
+				margin-top: 12px;
+				font-weight: 600;
+				cursor: pointer;
+			}
+			button:hover{
+				background-color: #004d99;
+			}
+			footer{
+				background-color: #004d99;
+				color: white;
+				text-align: center;
+				padding: 12px;
+				margin-top: 40px;
+				font-size: 14px;
+			}
+			/* Responsiveness*/
+			/*Tablets*/
+			@media( max-width: 1024px){
+				header h1{
+					font-size: 1.8rem;
+					
+				}
+				nav a{
+					margin: 10px;
+				}
+				section{
+					padding:20px;
+				}
+				
+				table, form{
+					width: 100%;
+				}
+			}
+			#darkModeToggle{
+				position: absolute;
+				top: 20px;
+				right: 25px;
+				background-color: #ffffff;
+				color: #004d99;
+				border: none;
+				padding: 6px 8px;
+
+				border-radius: 10%;
+				font-size: 18px;
+				font-weight: bold;
+				cursor: pointer;
+							}
+				#darkModeToggle:hover{
+					background-color: #ffd700;
+				}
+				body.dark-mode{
+					background-color: #1e1e1e;
+					color: #f5f5f5;
+				}
+				body.dark-mode header{
+					background-color: linear-gradient(135deg,#002b5c, #001f3f);
+				}
+				body.dark-mode nav{
+					background-color: #003366;
+				}
+				body.dark-mode section{
+					background-color: #2a2a2a;		
+				}
+				body.dark-mode table{
+					background-color: #333;
+				}
+				body.dark-mode th{
+					background-color: #004d99;
+				}
+				body.dark-mode button{
+					background-color: #004d99;
+				}
+				body.dark-mode button:hover{
+					background-color: #0078d4;
+				}
+	</style>
+</head>
+
+<body>
+	<header>
+		<h1> University of Ghana, LEGON</h1>
+		<button id="darkModeToggle"> Dark Mode</button>
+		<p> The best university in Ghana, situated in Accra</p>
+	</header>
+	<nav >
+		<a href="#courses"> Courses </a>
+		<a href="#hostels"> Hostels</a>
+		<a href="#gallery"> Gallery</a>
+		<a href="#contact"> Contact Us </a>
+	</nav>
+	<main> 
+		<section id="courses">
+			<h2> COURSES </h2>
+			<ol> 
+				<li> Business Administration </li>
+				<li> Computer Science  </li>
+				<li> Medicine </li>
+				<li> Public Health </li>
+				<li> Business Information System </li>
+
+			</ol>
+		</section>
+		<section id="hostels">
+			<table border="1">
+				<tr> 
+					<th> Hostel</th>
+					<th> Hostel Master</th>
+				</tr>
+				<tr>
+					<td> Nkrumah </td>
+					<td> Mr A</td>
+				</tr>
+				<tr>
+					<td> Gbanzaba </td>
+					<td> Mr B</td>
+				</tr>
+				<tr>
+					<td> Gbewaa </td>
+					<td> Mr C</td>
+				</tr>
+				<tr>
+					<td> Purser </td>
+					<td> Mr D</td>
+				</tr>
+			</table>
+		</section>
+		<section id="gallery">
+			<h2> Gallery</h2>
+			<img src="legon.jfif" alt="legon campus" >
+			<p> This is our school </p>
+
+			<video controls>
+				<source src="legon.mp4" type="video/mp4">
+					Your video format is not supported
+				</video>
+				<p> Watch our school </p>
+		</section>
+		<section id="contact">
+			<h2> Contact Us </h2>
+			<p> Email: legonghana.org</p>
+			<a href="https://www.google.com" target="_blank"> Visit our official website </a>
+			<h3> Subscribe to our newsletter </h3>
+			<form onSubmit="return checkForm()">
+				<label for="name"> Name: </label>
+				<input name="name" id="name" type="text">
+				<br><br>
+				<label for="phone"> Phone: </label>
+				<input name="phone" id="phone" type="tel">
+				<br><br>
+				<label for="">Email: </label>
+				<input name="email" id="email" type="email">
+				<br><br>
+				<label for="message"> Message: </label>
+				<textarea  rows="4" cols="40" id="message" name="message"> </textarea>
+				<br><br>
+				<button type="submit"> Subscribe </button>
+			</form>
+		</section>
+	</main>
+	<footer> 
+		<p>&copy; 2025 LEGON Accra, Ghana </p>
+	</footer>
+	<script>
+		window.onload = function() {
+			alert("welcome to my website");
+		}
+		// form validation
+		function checkForm(){
+			let name = document.getElementById("name").value;
+			let phone = document.getElementById("phone").value;
+			let email = document.getElementById("email").value;
+			let message = document.getElementById("message").value;
+
+			if(name === ""){
+				alert("please enter your name");
+				return false;
+			}
+			if(phone === "") {
+				alert("please enter your phone");
+				return false;
+
+			}
+			if(email === "") {
+				alert("please enter your email");
+				return false;
+			}
+			if(message === ""){
+				alert("please enter your message");
+				return false;	
+			}
+
+			let numbersOnly = /^\d+$/;
+			if(!numbersOnly.test(phone)){
+				alert("phone number must be only digits");
+				return false;
+			}
+			if(phone.length !== 10){
+				alert("phone must be ten digits(0-9)");
+				return false;
+			}
+			return true;
+		}
+	</script>
+</body>
+
+</html>
